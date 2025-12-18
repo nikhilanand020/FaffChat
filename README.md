@@ -341,9 +341,9 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 🆘 Support
 
-For technical support or questions about the assignment, hmu @ www.tushar.kr.bh@gmail.com .
+For technical support or questions about the assignment, nikhilanand020@gmail.com .
 
 ---
 
-**Built with ❤️ by Tushar (Xzist) **
+**Built with ❤️ by Nikhil Anand **
 
